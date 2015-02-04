@@ -1,8 +1,8 @@
-How to join us
+**How to join us**
 
 Contact XXX
 
-Things and tools to know
+**Prerequisites**
 
 Design research fundamentals
 GitHub wikis
