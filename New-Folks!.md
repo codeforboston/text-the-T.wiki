@@ -6,5 +6,5 @@ We meet 1-2 times per month (outside of hacknights) to hack on this project. We 
 
 **Prerequisites and how to get them**
 
-* Design research fundamentals: please read research materials we've compiled <here>.
+* Design research fundamentals: please read research materials we've compiled here.
 * Know how to use GitHub. To learn, please attend a training!
