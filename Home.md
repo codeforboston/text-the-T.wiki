@@ -9,7 +9,3 @@
 We will conduct design research into this space: the public transportation experience for riders with low information access. We will transform our learnings and insights into user stories that will inform the development of Matt's app -- we may even find that Matt should pivot from the original prototype entirely. 
 
 We will be documenting our efforts and challenges along the way, so that eventually we have a template for other impact-oriented projects at CfB.
-
-**Our Design Prompt**
-
-How can we improve the public transportation experience of riders with low information access?
