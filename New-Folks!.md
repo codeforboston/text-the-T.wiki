@@ -1,8 +1,10 @@
-**How to join us**
+So you want to join the project? Sweet!
 
-Contact XXX
+**Commitment**
 
-**Prerequisites**
+We meet 1-2 times per month (outside of hacknights) to hack on this project. We ask that all team members attend those meetings. We also request that team members attend hacknights on a semi-regular basis (couple times per month) so that we continue to leverage the CfB community and attract new team members. 
 
-Design research fundamentals
-GitHub wikis
+**Prerequisites and how to get them**
+
+* Design research fundamentals: please read research materials we've compiled <here>.
+* Know how to use GitHub. To learn, please attend a training!
