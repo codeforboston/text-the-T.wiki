@@ -6,5 +6,5 @@ We meet 1-2 times per month (outside of hacknights) to hack on this project, and
 
 **Prerequisites and how to get them**
 
-* Design research fundamentals: please read research materials we've compiled here.
+* Design research fundamentals: please read research materials we've compiled [here](https://codeforboston.hackpad.com/Design-Research-and-Tools-y2bAE9lKFbQ).
 * Know how to use GitHub for non-code work. To learn, please attend a training!
