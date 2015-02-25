@@ -4,7 +4,7 @@ So you want to help our project? Sweet!
 
 If you are here for tonight, these are the ways you can help us out:
 
-1. Take a look at over this wiki and let us know what's missing! 
+1. Have a look at this wiki and let us know what's missing! 
 2. Do you have connections with community groups who work in the public transportation space? Let us know!
 3. As you're reading over this documentation, do you find yourself saying "They should look into X?" or "I think X would be a great feature of this app"?  
 
