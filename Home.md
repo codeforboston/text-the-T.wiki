@@ -6,7 +6,7 @@
 
 ##Project Goals##
 
-We will conduct design research into this space: the public transportation experience for riders with low information access. We will transform our learnings and insights into user stories that will inform the development of Matt's app -- we may even find that Matt should pivot away from the original prototype entirely. 
+We will conduct design research into this space: the public transportation experience for riders with low information access. We will transform our learnings and insights into user stories that will inform the development of Matt's app -- we may even find that Matt should pivot away from the original prototype entirely. We will be documenting our efforts and challenges along the way, so that eventually we have a template for other impact-oriented projects at CfB.
 
 ##Our Design Prompt##
 
@@ -14,5 +14,4 @@ How can we improve the public transportation experience of riders with low infor
 
 ##Current Status##
 
-We are currently preparing to conduct research about how Text the T can best serve users. Do people need features we never thought of? Is one of our awesome ideas not quite as awesome as we originally thought? By going into the community and asking these questions directly, we hope to find out.
-We will be documenting our efforts and challenges along the way, so that eventually we have a template for other impact-oriented projects at CfB.
+We are currently preparing to conduct research about how Text the T can best serve users. Do people need features we never thought of? Is one of our awesome ideas not quite as awesome as we originally thought? By going into the community and asking these questions directly, we hope to find out. 
