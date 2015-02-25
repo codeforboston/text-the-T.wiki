@@ -9,7 +9,7 @@ If you are here for tonight, these are the ways you can help us out:
 
 ##"I want to be a part of this project long-term"##
 
-We meet 1-2 times per month (outside of hacknights) to hack on this project, and we ask that team members attend those meetings. We also request that team members attend hacknights on a semi-regular basis (couple times per month) so that we can leverage the CfB community, attract new input and team members, and share our successes and challenges with the rest of the brigade.
+We meet 1-2 times per month (outside of hacknights) to hack on this project. We also attend hacknights on a semi-regular basis (couple times per month) so that we can leverage the CfB community, attract new input and team members, and share our successes and challenges with the rest of the brigade.
 
 ###Prerequisites and how to get them###
 
